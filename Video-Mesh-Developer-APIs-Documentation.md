@@ -1,21 +1,23 @@
 ## Overview
-The Video Mesh Developer APIs are a way for you to retrieve analytics and monitoring data of your Video Mesh deployments through the Webex Developer Portal.\
+Video Mesh Developer APIs are a powerful set of tools that enables you to monitor and troubleshoot your Video Mesh deployments. You can troubleshoot an issue by triggering an on-demand test from the Webex Developer Portal and debug the issue by retrieving analytics and monitoring data using the APIs. The data retrieved from the Monitoring APIs can be integrated with your custom monitoring application.\
 The APIs are available at https://developer.webex.com/docs/api/v1/video-mesh. 
 
 
 ## Access Details
-Log in to the Developer Portal with a user account with Org Admin privileges. \
+1. Login to the Developer Portal with a user account that has Org Admin privileges. \
 \
-You should be able to view the list of Video Mesh APIs, as shown:
+2. You should be able to view a list of Video mesh APIs as shown below.
  
 ![list of Video Mesh APIs](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/list%20of%20Video%20Mesh%20APIS.png)
 
-## Trigger an API
-1.	Before you begin, enable **Use personal access token** in the portal to trigger the APIs.
+## Triggering an API
+Before you begin, enable **Use personal access token** in the portal for triggering the APIs.
 
 ![enable personal access token](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/enable%20personal%20access%20token.png)
  
-2.	Click the specific API you want to trigger.
+I.	To trigger **“GET” APIs**, follow the steps below. 
+        1. Click on the specific **“GET” API** you want to trigger.  
+        2. The APIs take Organization ID / Cluster ID / Node ID as a parameter along with the time range.
 
  
 The main **List** APIs take Organization ID as a parameter along with the time range.\
