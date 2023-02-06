@@ -4,19 +4,20 @@ The APIs are available at https://developer.webex.com/docs/api/v1/video-mesh.
 
 
 ## Access Details
-1. Login to the Developer Portal with a user account that has Org Admin privileges.\
+1. Login to the Developer Portal with a user account that has Org Admin privileges.
 2. You should be able to view a list of Video mesh APIs as shown below.
  
 ![list of Video Mesh APIs](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/list%20of%20Video%20Mesh%20APIS.png)
 
 ## Triggering an API
-Before you begin, enable **Use personal access token** in the portal for triggering the APIs.\
+Before you begin, enable **Use personal access token** in the portal for triggering the APIs.
 
 ![enable personal access token](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/enable%20personal%20access%20token.png)
  
-I.	To trigger **“GET” APIs**, follow the steps below.\
-        1. Click on the specific **“GET” API** you want to trigger.\
-        2. The APIs take Organization ID / Cluster ID / Node ID as a parameter along with the time range.\
+I.	To trigger **“GET” APIs**, follow the steps below.
+        
+1. Click on the specific **“GET” API** you want to trigger.
+2. The APIs take Organization ID / Cluster ID / Node ID as a parameter along with the time range.
 
  
 The main **List** APIs take Organization ID as a parameter along with the time range.\
@@ -42,7 +43,8 @@ https://developer.webex.com/docs/api/v1/video-mesh/list-cluster-details \
 
  
 
-4.	The API response returned from the main **List** APIs has data containing the clusterId/nodeId which you can use in other APIs. **Input** the IDs as shown here:
+4.	Enter the IDs (node/cluster) in the fields shown below.  
+
 
 ![input clusterId](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/input%20clusterId.png)
 
@@ -52,56 +54,92 @@ https://developer.webex.com/docs/api/v1/video-mesh/list-cluster-details \
  
 
  
-The **Response Properties** section in the Developer Portal provides details of the data that the APIs return.
+5. The **Response Properties** section in the Developer Portal provides details of the data that the APIs return.
 
+II. To trigger “POST” APIs, follow the steps below.  
+1. Click on the specific “POST” API you want to trigger. Enter the IDs (node/cluster) in the fields shown below.\
+NOTE: While triggering a test for a cluster, you can choose to trigger the test for specific nodes of that cluster (maximum 10 for each test).  
+2. Enter the list of nodeIds here:
+3. Enter the test type here:
+4. The “Response” section in the Developer Portal provides details of the data returned by the APIs.
+5. You will get a “commandId” in the response for each test that is triggered, as shown below.
+6. This commandId can be used to check the status of the triggered test as well as the result of the test once it is completed.
+7. Enter the commandId for “GET” Test status API and “GET” Test results API here: 
+
+NOTE: Once the status of a triggered test changes to “Completed”, it will take a few minutes for the test results to be displayed.  
 ## Using Integrations for Third-party Applications
-To use integrations, create one with “spark-admin:video_mesh_api_read” scope at https://developer.webex.com/my-apps/new/integration 
+The Integrations listed below are supported for Video Mesh APIs. You can create new integrations at https://developer.webex.com/my-apps/new/integration 
+* spark-admin:video_mesh_api_write - Used for triggering the tests on Video Mesh Clusters and Nodes. 
+* spark-admin:video_mesh_api_read - Used for all other APIs to retrieve data. 
 
-You can find details of creating and using integrations here: https://developer.webex.com/blog/real-world-walkthrough-of-building-an-oauth-webex-integration
+You can find details of creating and using integrations here: https://developer.webex.com/blog/real-world-walkthrough-of-building-an-oauth-webex-integration 
 
 
 ## Video Mesh API Details
 The following APIs are currently available: 
-### 1.Cluster and Node Availability 
-Returns data consisting of the timeline of availability information for clusters (Available/Partially Available/Unavailable) and nodes (Available/Unavailable). 
+### **1. Cluster and Node Availability**
+Returns data mentioning the timeline of availability for clusters (Available/Partially Available/Unavailable) and nodes (Available/Unavailable).  
 
-### 2.Media Health Monitor Tool Results
-Returns the trend of results from the Media Health Monitor tool that runs on a Video Mesh node (if enabled). It helps in identifying and diagnosing SIP signaling, Media Signaling, and Media Cascade Path issues.
+### **2. Overflow to Cloud**
+Returns the data trend for the number of call legs that overflowed to cloud clusters and reasons for the overflows.
 
-### 3.Overflow to Cloud
-Returns the trend data for the number of call legs that overflowed to cloud clusters and the reasons for the overflows.
-
-### 4.Cluster Call Redirects
+### **3. Cluster Call Redirects**
 Returns the trend data for the number of call legs that were redirected to other On-Premise clusters and the reasons for the redirects.
 
-### 5.Reachability Test Results
-Returns the trend of results of the port reachability checks run on a Video Mesh Node to Webex Cloud data centers. It helps in identifying and diagnosing issues related to port reachability.
-	 
-### 6. Clusters Utilization
-Returns the trend data for the resource utilization metrics in the Video Mesh cluster, such as Peak and Average CPU and Maximum number of Active Call Legs.
+### **4. Clusters Utilization**
+Returns the data trend for the resource utilization metrics in the Video Mesh cluster, such as Peak and Average CPU, and Maximum number of Active Call Legs.
 
-### 7. Clusters Details
+### **5. Clusters Details**
 Returns the details of all clusters registered in the organization such as nodes registered, upgrade schedule, upgrade timezone etc.
 
-\
-The below APIs support only a limited time range of past 1 week for the requests:
-1.	Media Health Monitor Tool Results 
-2.	Reachability Test Results
+### **6. Trigger Cluster and Node Troubleshooting Tests**
+Triggers an On-Demand Media Health Monitor/Network/Reachability test for a cluster or node based on the input provided.  
 
+### **7. Status of Triggered Test**
+Returns the status of the test triggered using the Trigger Troubleshooting Test APIs. The test status can be “Dispatched”/”Completed”/”Errored”.
+
+### **8. Get Test Results using Command ID**
+Returns the results of the Media Health Monitor/Network/Reachability Tests triggered using Trigger Troubleshooting tests API with a Command ID.
+
+### **9. Media Health Monitor Test Results**
+Returns the results from the Media Health Monitor tool that runs on a Video Mesh Node (if enabled). It helps in identifying and diagnosing SIP Signaling, Media Signaling, and Media Cascade Path issues.
+
+### **10. Network Test Results**
+Returns the results of the following Network Tests:\
+A. Bandwidth Test - Tests the bandwidth parameters of the Video Mesh Node's network by running a test from Video Mesh Node to Cloud Services.\
+B. DNS Resolution Test - Tests the resolution of IP addresses related to Cloud Services, against the DNS Servers configured on the Video Mesh Node's network.\
+C. HTTPS Connectivity Test - Tests whether the Video Mesh Node is able to connect to the Cloud Services via the HTTPS Protocol.\
+D. WebSocket Connectivity Test - Tests whether the Video Mesh Node is able to connect to the Webex Cloud Services via WebSocket.
+
+### **11. Reachability Test Results**
+Returns the results of the port reachability checks run on a Video Mesh Node to Webex Cloud data centers. It helps in identifying and diagnosing issues related to port reachability.
+
+
+\
 Based on the time range selected, the data aggregation interval for some of the API response changes. This is indicated in the **aggregationInterval** attribute of the API response.
 - <= 24 hours - The data aggregation interval is 10 mins 
 - \> 24 hours AND  <=7 Days  - The data aggregation interval is 1 hour 
 - \> 7 days and <= 30 Days - The data aggregation interval is 3 hours
 - \> 30 days and <= 90 Days - The data aggregation interval is 8 hours
 
-There may be a delay of up to 30 minutes for the latest aggregated data to be available in the API.
+There may be a delay of up to 30 minutes for the latest aggregated data to be available in the API. 
 
-This data aggregation interval is applicable to the below APIs, and their minimum refresh time is 10 minutes.
+This data aggregation interval is applicable to the APIs listed below, and their minimum refresh time is 10 minutes.
 1.	Overflow to Cloud
 2.	Cluster Call Redirects
 3.	Cluster Utilization
 
-The Media Health Monitor Tests and Reachability Tests are invoked periodically on the nodes at intervals of 1 hour and 4 hours respectively.  The APIs show the data of new test runs on data of new test runs only after this period has elapsed.
+The APIs listed below support only a limited time range of the past 1 week for requests:
+1.	Media Health Monitor Test Results 
+2.	Reachability Test Results
+3.	Network Test Results
+
+The Media Health Monitor Tests and Reachability Tests are invoked periodically on the nodes at intervals of 6 hours, whereas the Network tests are invoked at intervals of 12 hours. The APIs show data of new test runs only after this period has elapsed.
+
+
+## Rate Limiting
+The APIs have Rate Limiting implemented on them at a user level. See Table below for details. 
+<img width="628" alt="Screenshot 2023-02-06 at 10 11 38 PM" src="https://user-images.githubusercontent.com/103569144/217031318-f3927e39-d7bd-43d0-8eb2-04493005b527.png">
 
 
 ## Third-party Client Application 
