@@ -4,27 +4,29 @@ The APIs are available at https://developer.webex.com/docs/api/v1/video-mesh.
 
 
 ## Access Details
-1. Login to the Developer Portal with a user account that has Org Admin privileges. \
+1. Login to the Developer Portal with a user account that has Org Admin privileges.\
 2. You should be able to view a list of Video mesh APIs as shown below.
  
 ![list of Video Mesh APIs](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/list%20of%20Video%20Mesh%20APIS.png)
 
 ## Triggering an API
-Before you begin, enable **Use personal access token** in the portal for triggering the APIs.
+Before you begin, enable **Use personal access token** in the portal for triggering the APIs.\
 
 ![enable personal access token](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/enable%20personal%20access%20token.png)
  
-I.	To trigger **“GET” APIs**, follow the steps below. \
-        1. Click on the specific **“GET” API** you want to trigger.  \
-        2. The APIs take Organization ID / Cluster ID / Node ID as a parameter along with the time range. \
+I.	To trigger **“GET” APIs**, follow the steps below.\
+        1. Click on the specific **“GET” API** you want to trigger.\
+        2. The APIs take Organization ID / Cluster ID / Node ID as a parameter along with the time range.\
 
  
 The main **List** APIs take Organization ID as a parameter along with the time range.\
 ![query parameters](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/query%20parameters.png)
  
 
-You can get the Organization ID from this API: \
+NOTE: You can get the Organization ID from this API: \
 https://developer.webex.com/docs/api/v1/organizations \
+You can get the list of IDs of all clusters and nodes of the organization using this API: \
+https://developer.webex.com/docs/api/v1/video-mesh/list-cluster-details \
 ![organizations](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/organizations.png)
 
 
