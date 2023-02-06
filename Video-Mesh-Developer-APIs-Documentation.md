@@ -11,7 +11,7 @@ The APIs are available at https://developer.webex.com/docs/api/v1/video-mesh.
 
 
 ## Triggering an API
-Before you begin, enable **Use personal access token** in the portal for triggering the APIs.
+Before you begin, enable **"Use personal access token"** in the portal for triggering the APIs.
 
 ![enable personal access token](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/enable%20personal%20access%20token.png)
  
@@ -84,6 +84,8 @@ NOTE: While triggering a test for a cluster, you can choose to trigger the test 
 
 
 NOTE: Once the status of a triggered test changes to “Completed”, it will take a few minutes for the test results to be displayed.  
+
+
 ## Using Integrations for Third-party Applications
 The Integrations listed below are supported for Video Mesh APIs. You can create new integrations at https://developer.webex.com/my-apps/new/integration 
 * spark-admin:video_mesh_api_write - Used for triggering the tests on Video Mesh Clusters and Nodes. 
