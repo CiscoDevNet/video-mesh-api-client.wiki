@@ -7,7 +7,8 @@ The APIs are available at https://developer.webex.com/docs/api/v1/video-mesh.
 1. Login to the Developer Portal with a user account that has Org Admin privileges.
 2. You should be able to view a list of Video mesh APIs as shown below.
  
-![list of Video Mesh APIs](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/list%20of%20Video%20Mesh%20APIS.png)
+<img width="255" alt="Screenshot 2023-02-06 at 10 23 18 PM" src="https://user-images.githubusercontent.com/103569144/217034089-802016dd-7dd7-460e-9290-562f73549650.png">
+
 
 ## Triggering an API
 Before you begin, enable **Use personal access token** in the portal for triggering the APIs.
@@ -16,13 +17,11 @@ Before you begin, enable **Use personal access token** in the portal for trigger
  
 I.	To trigger **“GET” APIs**, follow the steps below.
         
-1. Click on the specific **“GET” API** you want to trigger.
-2. The APIs take Organization ID / Cluster ID / Node ID as a parameter along with the time range.
+1.	Click on the specific **“GET” API** you want to trigger.
+2.	The APIs take Organization ID / Cluster ID / Node ID as a parameter along with the time range.
 
- 
-The main **List** APIs take Organization ID as a parameter along with the time range.\
-![query parameters](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/query%20parameters.png)
- 
+<img width="514" alt="Screenshot 2023-02-06 at 10 32 05 PM" src="https://user-images.githubusercontent.com/103569144/217036125-81035328-579a-4efe-b4e1-f6f4b211b3f5.png">
+
 
 NOTE: You can get the Organization ID from this API: \
 https://developer.webex.com/docs/api/v1/organizations \
@@ -31,7 +30,7 @@ https://developer.webex.com/docs/api/v1/video-mesh/list-cluster-details \
 ![organizations](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/organizations.png)
 
 
-3.	Click **Run** and copy the **id** of the desired organization from the API response.
+3.	Click **Run** and copy the **"id"** of the desired organization from the API response.
 
 ![execute query](https://github.com/CiscoDevNet/video-mesh-api-client/blob/master/docs/images/execute%20query.png) 
 
@@ -56,15 +55,33 @@ https://developer.webex.com/docs/api/v1/video-mesh/list-cluster-details \
  
 5. The **Response Properties** section in the Developer Portal provides details of the data that the APIs return.
 
-II. To trigger “POST” APIs, follow the steps below.  
-1. Click on the specific “POST” API you want to trigger. Enter the IDs (node/cluster) in the fields shown below.\
-NOTE: While triggering a test for a cluster, you can choose to trigger the test for specific nodes of that cluster (maximum 10 for each test).  
-2. Enter the list of nodeIds here:
+II. To trigger **“POST” APIs**, follow the steps below.  
+1. Click on the specific **“POST” API** you want to trigger. Enter the IDs (node/cluster) in the fields shown below.
+
+<img width="504" alt="Screenshot 2023-02-06 at 10 34 40 PM" src="https://user-images.githubusercontent.com/103569144/217036775-ccbe2dc4-59c9-4680-b227-d2d9231d67e3.png">
+
+
+\
+<img width="502" alt="Screenshot 2023-02-06 at 10 35 01 PM" src="https://user-images.githubusercontent.com/103569144/217036802-0eaa9573-ae26-4909-953e-d18247a821fc.png">
+
+
+NOTE: While triggering a test for a cluster, you can choose to trigger the test for specific nodes of that cluster (maximum 10 for each test).
+ 
+2. Enter the list of _nodeIds_ here:
+<img width="514" alt="Screenshot 2023-02-06 at 10 41 06 PM" src="https://user-images.githubusercontent.com/103569144/217038231-db63e02d-3f5c-4310-9c8a-8c4a7197bee8.png">
+
 3. Enter the test type here:
+<img width="500" alt="Screenshot 2023-02-06 at 10 41 55 PM" src="https://user-images.githubusercontent.com/103569144/217038490-dc3eb501-337e-45c5-bff3-bb5ded024226.png">
+
+
 4. The “Response” section in the Developer Portal provides details of the data returned by the APIs.
-5. You will get a “commandId” in the response for each test that is triggered, as shown below.
-6. This commandId can be used to check the status of the triggered test as well as the result of the test once it is completed.
-7. Enter the commandId for “GET” Test status API and “GET” Test results API here: 
+5. You will get a _“commandId”_ in the response for each test that is triggered, as shown below.
+<img width="570" alt="Screenshot 2023-01-11 at 4 42 16 PM" src="https://user-images.githubusercontent.com/103569144/217039066-51b08c8c-7d0b-474f-bf54-e57d6b389a19.png">
+
+6. This _commandId_ can be used to check the status of the triggered test as well as the result of the test once it is completed.
+7. Enter the _commandId_ for **“GET”** Test status API and **“GET”** Test results API here: 
+<img width="538" alt="Screenshot 2023-01-11 at 5 51 28 PM" src="https://user-images.githubusercontent.com/103569144/217039114-038352dc-6a8a-404a-add7-3e19edd9a578.png">
+
 
 NOTE: Once the status of a triggered test changes to “Completed”, it will take a few minutes for the test results to be displayed.  
 ## Using Integrations for Third-party Applications
