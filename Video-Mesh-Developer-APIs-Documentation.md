@@ -20,8 +20,7 @@ I.	To trigger **“GET” APIs**, follow the steps below.
 1.	Click on the specific **“GET” API** you want to trigger.
 2.	The APIs take Organization ID / Cluster ID / Node ID as a parameter along with the time range.
 
-<img width="514" alt="Screenshot 2023-02-06 at 10 32 05 PM" src="https://user-images.githubusercontent.com/103569144/217036125-81035328-579a-4efe-b4e1-f6f4b211b3f5.png">
-
+![query parameters](https://github.com/CiscoDevNet/video-mesh-api-client/blob/345de8220aa2f18e9e6bb30dc337833c77f1c53a/docs/images/query%20parameters.png)
 
 NOTE: You can get the Organization ID from this API: \
 https://developer.webex.com/docs/api/v1/organizations \
