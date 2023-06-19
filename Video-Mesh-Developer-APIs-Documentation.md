@@ -132,6 +132,8 @@ D. WebSocket Connectivity Test - Tests whether the Video Mesh Node is able to co
 ### **11. Reachability Test Results**
 Returns the results of the port reachability checks run on a Video Mesh Node to Webex Cloud data centers. It helps in identifying and diagnosing issues related to port reachability.
 
+### **12. Client Type Distribution Details**
+Returns the distribution of various client types across Video Mesh Clusters. The supported client types are SIP Devices, Webex App VDI, Webex App Mobile, Webex App Desktop and Webex Devices. At each aggravated interval, the count represents the number of clients that joined a call during that period.
 
 \
 Based on the time range selected, the data aggregation interval for some of the API response changes. This is indicated in the **aggregationInterval** attribute of the API response.
@@ -146,7 +148,9 @@ This data aggregation interval is applicable to the APIs listed below, and their
 1.	Overflow to Cloud
 2.	Cluster Call Redirects
 3.	Cluster Utilization
+4.	Client Type Distribution Details
 
+ 
 The APIs listed below support only a limited time range of the past 1 week for requests:
 1.	Media Health Monitor Test Results 
 2.	Reachability Test Results
