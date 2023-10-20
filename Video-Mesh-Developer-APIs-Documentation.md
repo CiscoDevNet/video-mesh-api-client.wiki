@@ -135,6 +135,12 @@ Returns the results of the port reachability checks run on a Video Mesh Node to 
 ### **12. Client Type Distribution Details**
 Returns the distribution of various client types across Video Mesh Clusters. The supported client types are SIP Devices, Webex App VDI, Webex App Mobile, Webex App Desktop and Webex Devices. At each aggravated interval, the count represents the number of clients that joined a call during that period.
 
+### **13. Event Threshold Configuration Details**
+Returns the results for event threshold configurations using the List/Get Event Threshold Configuration APIs. It helps in showing data regarding the current thresholds being used for the generation of Video Mesh Events.
+
+### **14. Update and Reset Event Threshold Configuration**
+Updates/Resets the event threshold configuration using the Update/Reset Event Threshold Configuration APIs. It helps to change the thresholds being used for the generation of Video Mesh Events. 
+
 \
 Based on the time range selected, the data aggregation interval for some of the API response changes. This is indicated in the **aggregationInterval** attribute of the API response.
 - <= 24 hours - The data aggregation interval is 10 mins 
