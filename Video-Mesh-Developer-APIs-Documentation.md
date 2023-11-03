@@ -166,8 +166,9 @@ The Media Health Monitor Tests and Reachability Tests are invoked periodically o
 
 
 ## Video Mesh Events
-The Threshold APIs are being used for the Video Mesh Events service that will send proactive alerts to the customers who have subscribed to the service. 
-For Detailed Documentation please check here - https://www-author3.cisco.com/content/en/us/td/docs/voice_ip_comm/cloudCollaboration/wbxt/videomesh/cmgt_b_webex-video-mesh-deployment-guide/cmgt_b_hybrid-media-deployment-guide_chapter_0100.html#webhooks-for-video-mesh-alerts
+The Administrators can subscribe to proactive events for Video Mesh. The supported ones are clusterCallsRedirected and orgCallsOverflowed.
+The thresholds for these events can be configured using the Event Threshold Configuration APIs. 
+For Detailed Documentation please check here - https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cloudCollaboration/wbxt/videomesh/cmgt_b_webex-video-mesh-deployment-guide/cmgt_b_hybrid-media-deployment-guide_chapter_0100.html#webhooks-for-video-mesh-alerts
 
 ## Rate Limiting
 The APIs have Rate Limiting implemented on them at a user level. See Table below for details. 
