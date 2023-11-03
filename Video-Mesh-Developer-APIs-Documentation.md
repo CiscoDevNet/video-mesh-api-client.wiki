@@ -165,6 +165,10 @@ The APIs listed below support only a limited time range of the past 1 week for r
 The Media Health Monitor Tests and Reachability Tests are invoked periodically on the nodes at intervals of 6 hours, whereas the Network tests are invoked at intervals of 12 hours. The APIs show data of new test runs only after this period has elapsed.
 
 
+## Video Mesh Events
+The Threshold APIs are being used for the Video Mesh Events service that will send proactive alerts to the customers who have subscribed to the service. 
+For Detailed Documentation please check here - https://www-author3.cisco.com/content/en/us/td/docs/voice_ip_comm/cloudCollaboration/wbxt/videomesh/cmgt_b_webex-video-mesh-deployment-guide/cmgt_b_hybrid-media-deployment-guide_chapter_0100.html#webhooks-for-video-mesh-alerts
+
 ## Rate Limiting
 The APIs have Rate Limiting implemented on them at a user level. See Table below for details. 
 <img width="628" alt="Screenshot 2023-02-06 at 10 11 38 PM" src="https://user-images.githubusercontent.com/103569144/217031318-f3927e39-d7bd-43d0-8eb2-04493005b527.png">
