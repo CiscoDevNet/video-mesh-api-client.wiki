@@ -155,8 +155,8 @@ This data aggregation interval is applicable to the APIs listed below, and their
 2.	Cluster Call Redirects
 3.	Cluster Utilization
 4.	Client Type Distribution Details
+5.      Cluster and Node Availability 
 
- 
 The APIs listed below support only a limited time range of the past 1 week for requests:
 1.	Media Health Monitor Test Results 
 2.	Reachability Test Results
