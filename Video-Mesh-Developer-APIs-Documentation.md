@@ -149,6 +149,7 @@ Based on the time range selected, the data aggregation interval for some of the 
 - \> 30 days and <= 90 Days - The data aggregation interval is 8 hours
 
 There may be a delay of up to 30 minutes for the latest aggregated data to be available in the API. 
+The minimum time interval that can be queries is 10 mins since that is the minimum aggregation interval. 
 
 This data aggregation interval is applicable to the APIs listed below, and their minimum refresh time is 10 minutes.
 1.	Overflow to Cloud
